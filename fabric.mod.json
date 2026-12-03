@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "neonwater",
+  "version": "${version}",
+  "name": "Neon Water",
+  "description": "Realistic water, lava, slime and honey physics effects: splashes, boat wakes, TNT shockwaves, whirlpools, boiling lava, sticky coatings. Inspired by SlashTest's Gemini 4 Neon water physics test.",
+  "authors": ["You"],
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.neonwater.NeonWater"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.4", "java": ">=21", "fabric-api": "*" }
+}
